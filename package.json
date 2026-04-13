@@ -1,0 +1,22 @@
+{
+  "name": "library-management-system",
+  "version": "1.0.0",
+  "description": "A complete MERN stack Library Management System",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "build": "concurrently \"cd server && npm install\" \"cd client && npm install && npm run build\"",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "dependencies": {
+    "concurrently": "^7.6.0"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
